@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Como as pessoas viviam sem? — Turmas do Pré 2026 · Escola Acácias</title>
+  <meta name="description" content="Entrevistas das Turmas do Pré 2026 da Escola Acácias: como as pessoas viviam sem?">
+  <meta property="og:title" content="Como as pessoas viviam sem? — Turmas do Pré 2026">
+  <meta property="og:description" content="Entrevistas das Turmas do Pré 2026 da Escola Acácias.">
+  <meta property="og:image" content="capa.jpg">
+  <meta name="theme-color" content="#ffffff">
+  <style>
+    :root { --azul:#27235E; --amarelo:#FFCC1D; --vermelho:#E42127; --verde:#8DC63F; }
+    * { box-sizing:border-box; margin:0; }
+    html, body { background:#fff; color:var(--azul); }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      min-height:100dvh; display:flex; flex-direction:column;
+    }
+    .listra { display:grid; grid-template-columns:repeat(4,1fr); height:8px; }
+    .listra span:nth-child(1){background:var(--verde)} .listra span:nth-child(2){background:var(--amarelo)}
+    .listra span:nth-child(3){background:var(--vermelho)} .listra span:nth-child(4){background:var(--azul)}
+    main { flex:1; width:100%; max-width:960px; margin:0 auto; padding:24px 16px 32px; text-align:center; }
+    .logo { width:min(256px,58vw); height:auto; display:block; margin:8px auto 20px; }
+    h1 { font-size:clamp(1.5rem, 5.5vw, 2.4rem); line-height:1.15; font-weight:800; letter-spacing:-.01em; }
+    .traco { width:96px; height:6px; border-radius:3px; background:var(--amarelo); margin:14px auto 10px; }
+    .sub { font-size:clamp(1rem,3.8vw,1.2rem); font-weight:600; opacity:.85; margin-bottom:22px; }
+    .player { position:relative; border-radius:14px; overflow:hidden; background:#000;
+              box-shadow:0 10px 30px rgba(39,35,94,.18); aspect-ratio:16/9; }
+    video { width:100%; height:100%; display:block; background:#000; }
+    .dica { font-size:.9rem; opacity:.7; margin-top:12px; }
+    .equipe { margin-top:28px; font-size:1rem; line-height:1.6; }
+    .equipe strong { font-weight:700; }
+  </style>
+</head>
+<body>
+  <div class="listra" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <main>
+    <img class="logo" src="logo.png" alt="Escolinha das Acácias e Escola Acácias">
+    <h1>Como as pessoas viviam sem?</h1>
+    <div class="traco" aria-hidden="true"></div>
+    <p class="sub">Entrevistas das Turmas do Pré 2026</p>
+
+    <div class="player">
+      <video controls playsinline preload="metadata" poster="capa.jpg">
+        <source src="video.mp4" type="video/mp4">
+        Seu navegador não conseguiu reproduzir o vídeo. <a href="video.mp4">Baixe aqui</a>.
+      </video>
+    </div>
+    <p class="dica">Toque no play · Para visualizar em tela cheia gire o celular.</p>
+
+    <div class="equipe">
+      <p><strong>Professoras:</strong> Daniela e Viviane</p>
+      <p><strong>Auxiliares:</strong> Paula, Alessandra e Sofia</p>
+    </div>
+  </main>
+  <div class="listra" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+</body>
+</html>
